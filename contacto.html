@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Escuela Moderna</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/contacto.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="img/icono.png" alt="Logo Escuela Moderna">
+                    <h1>Escuela Moderna</h1>
+                </div>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <nav id="nav">
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="noticias.html">Noticias</a></li>
+                        <li><a href="calendario.html">Calendario</a></li>
+                        <li><a href="galeria.html">Galería</a></li>
+                        <li><a href="contacto.html" class="active">Contacto</a></li>
+                        <li><a href="sobre-nosotros.html">Sobre Nosotros</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="contacto-principal">
+            <div class="container">
+                <h1>Contacto</h1>
+                <p class="subtitulo-contacto">Estamos listos para responder tus preguntas. Contáctanos por el medio que prefieras.</p>
+                
+                <div class="contacto-container">
+                    <div class="info-contacto">
+                        <h2>Información de Contacto</h2>
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h3>Dirección</h3>
+                                <p>Calle Principal 123, Colonia Centro<br>Ciudad, Estado 12345</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h3>Teléfonos</h3>
+                                <p>Oficina: (555) 123-4567<br>Admisiones: (555) 123-4568</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h3>Correo Electrónico</h3>
+                                <p>info@escuelamoderna.edu<br>admisiones@escuelamoderna.edu</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h3>Horario de Atención</h3>
+                                <p>Lunes a Viernes: 7:00 AM - 6:00 PM<br>Sábados: 9:00 AM - 1:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="formulario-container">
+                        <h2>Envíanos un Mensaje</h2>
+                        
+                        <div id="form-message" class="hidden"></div>
+                        
+                        <form id="contacto-form" class="formulario">
+                            <div class="form-group">
+                                <label for="nombre">Nombre *</label>
+                                <input type="text" id="nombre" name="nombre" required>
+                                <span class="error-message" id="error-nombre"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="correo">Correo Electrónico *</label>
+                                <input type="email" id="correo" name="correo" required>
+                                <span class="error-message" id="error-correo"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="asunto">Asunto</label>
+                                <input type="text" id="asunto" name="asunto">
+                            </div>
+                            <div class="form-group">
+                                <label for="mensaje">Mensaje *</label>
+                                <textarea id="mensaje" name="mensaje" required></textarea>
+                                <span class="error-message" id="error-mensaje"></span>
+                            </div>
+                            <button type="submit" class="submit-btn">Enviar Mensaje</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+        </main>
+    
+    <footer>
+        </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/contacto.js"></script> 
+</body>
+</html>

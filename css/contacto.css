@@ -1,0 +1,196 @@
+/* Archivo: contacto.css */
+
+/* Estilos de la sección principal de contacto */
+.contacto-principal {
+    padding: 4rem 0;
+    background-color: var(--bg-light); /* Fondo claro para la sección */
+}
+
+.contacto-principal h1 {
+    color: var(--primary-color);
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.subtitulo-contacto {
+    text-align: center;
+    color: var(--gray);
+    font-size: 1.1rem;
+    margin-bottom: 3rem;
+}
+
+/* Contenedor principal (información a la izquierda, formulario a la derecha) */
+.contacto-container {
+    display: flex;
+    gap: 3rem;
+    align-items: flex-start; /* Alinear arriba */
+}
+
+/* Lado de Información */
+.info-contacto {
+    flex: 1;
+    background-color: var(--primary-color); /* Fondo oscuro (azul) */
+    color: var(--white);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.info-contacto h2 {
+    color: var(--secondary-color); /* Naranja */
+    margin-bottom: 2rem;
+    text-align: left;
+    font-size: 1.8rem;
+}
+
+.info-item {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 2rem;
+    gap: 1.5rem;
+}
+
+.info-item i {
+    font-size: 1.8rem;
+    color: var(--accent-color); /* Rojo/Acento */
+    min-width: 30px; /* Para alinear el texto si el icono es grande */
+}
+
+.info-item h3 {
+    margin: 0;
+    font-size: 1.2rem;
+    color: var(--white);
+    opacity: 0.9;
+}
+
+.info-item p {
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.4;
+    color: var(--white);
+    opacity: 0.8;
+}
+
+/* Lado del Formulario */
+.formulario-container {
+    flex: 2; /* El formulario ocupa más espacio */
+    background-color: var(--white);
+    padding: 2.5rem;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.formulario-container h2 {
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+    text-align: left;
+    border-bottom: 2px solid var(--secondary-color);
+    padding-bottom: 0.5rem;
+    display: inline-block;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+    color: var(--primary-color);
+}
+
+.formulario input[type="text"],
+.formulario input[type="email"],
+.formulario textarea {
+    width: 100%;
+    padding: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.formulario input:focus,
+.formulario textarea:focus {
+    border-color: var(--secondary-color);
+    box-shadow: 0 0 5px rgba(255, 153, 0, 0.5);
+    outline: none;
+}
+
+.formulario textarea {
+    resize: vertical;
+    min-height: 150px;
+}
+
+/* Botón de Enviar */
+.submit-btn {
+    display: block;
+    width: 100%;
+    padding: 1rem;
+    background-color: var(--accent-color); /* Color de acento (Rojo) */
+    color: var(--white);
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.submit-btn:hover {
+    background-color: #c0392b;
+    transform: translateY(-2px);
+}
+
+/* Mensajes de Validación y Estado */
+.error-message {
+    color: var(--accent-color);
+    font-size: 0.9rem;
+    display: block;
+    margin-top: 0.3rem;
+    height: 1em; /* Reservar espacio */
+}
+
+.form-group.error input,
+.form-group.error textarea {
+    border-color: var(--accent-color);
+}
+
+#form-message {
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+    border-radius: 5px;
+    font-weight: bold;
+    text-align: center;
+}
+
+#form-message.success {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+#form-message.error-submit {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .contacto-container {
+        flex-direction: column;
+    }
+
+    .info-contacto,
+    .formulario-container {
+        flex: none;
+        width: 100%;
+    }
+}

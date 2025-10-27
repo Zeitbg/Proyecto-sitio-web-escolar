@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería - Escuela Moderna</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/galeria.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="img/icono.png" alt="Logo Escuela Moderna">
+                    <h1>Escuela Moderna</h1>
+                </div>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <nav id="nav">
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="noticias.html">Noticias</a></li>
+                        <li><a href="calendario.html">Calendario</a></li>
+                        <li><a href="galeria.html" class="active">Galería</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                        <li><a href="sobre-nosotros.html">Sobre Nosotros</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="galeria-principal">
+            <div class="container">
+                <h1>Galería de Fotos</h1>
+                
+                <div class="galeria-filtros">
+                    <button class="btn-filtro-galeria active" data-filtro="todos">Todos</button>
+                    <button class="btn-filtro-galeria" data-filtro="eventos">Eventos</button>
+                    <button class="btn-filtro-galeria" data-filtro="deportes">Deportes</button>
+                    <button class="btn-filtro-galeria" data-filtro="clases">Clases</button>
+                    <button class="btn-filtro-galeria" data-filtro="videos">Especiales</button>
+                </div>
+
+                <div class="galeria-grid">
+                    <div class="galeria-item" data-categoria="eventos">
+                        <img src="img/uno.jpg" alt="Feria Cultural">
+                        <div class="galeria-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                    <div class="galeria-item" data-categoria="deportes">
+                        <img src="img/campeonato.jpg" alt="Campeonato de Fútbol">
+                        <div class="galeria-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                    <div class="galeria-item" data-categoria="clases">
+                        <img src="img/ciancias.jpg" alt="Clase de Ciencias">
+                        <div class="galeria-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                    <div class="galeria-item" data-categoria="eventos">
+                        <img src="img/graduacion.jpg" alt="Graduación 2024">
+                        <div class="galeria-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                    <div class="galeria-item" data-categoria="deportes">
+                        <img src="img/natacion.jpg" alt="Competencia de Natación">
+                        <div class="galeria-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                    <div class="galeria-item" data-categoria="videos">
+                        <img src="img/muertos.jpeg" alt="Dia de muertos">
+                        <div class="galeria-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                    <div class="galeria-item" data-categoria="clases">
+                        <img src="img/arte.jpg" alt="Taller de Arte">
+                        <div class="galeria-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                    <div class="galeria-item" data-categoria="eventos">
+                        <img src="img/festival.jpg" alt="Festival de Música">
+                        <div class="galeria-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                    <div class="galeria-item" data-categoria="deportes">
+                        <img src="img/olimpiadas.jpg" alt="Olimpiadas Escolares">
+                        <div class="galeria-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                    <div class="galeria-item" data-categoria="clases">
+                        <img src="img/experimento.jpg" alt="Experimento de Química">
+                        <div class="galeria-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                    <div class="galeria-item" data-categoria="videos">
+                        <img src="img/examenes.jpeg" alt="Exámenes Finales">
+                        <div class="galeria-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                    <div class="galeria-item" data-categoria="eventos">
+                        <img src="img/maestro.jpg" alt="Día del Maestro">
+                        <div class="galeria-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-content">
+            <button class="lightbox-close">&times;</button>
+            <button class="lightbox-nav lightbox-prev"><i class="fas fa-chevron-left"></i></button>
+            <img src="" alt="" class="lightbox-image">
+            <button class="lightbox-nav lightbox-next"><i class="fas fa-chevron-right"></i></button>
+            <div class="lightbox-caption"></div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Calle Principal 123, Ciudad</p>
+                    <p><i class="fas fa-phone"></i> (555) 123-4567</p>
+                    <p><i class="fas fa-envelope"></i> info@escuelamoderna.edu</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Enlaces Rápidos</h3>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="noticias.html">Noticias</a></li>
+                        <li><a href="calendario.html">Calendario</a></li>
+                        <li><a href="galeria.html">Galería</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Redes Sociales</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Escuela Moderna. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/galeria.js"></script>
+</body>
+</html>

@@ -1,0 +1,602 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    /* Colores base para referencia */
+    --primary-color: #004d99; /* Azul Oscuro (Primario) */
+    --secondary-color: #ff9900; /* Naranja/Ámbar (Secundario/Interactivo) */
+    --accent-color: #e74c3c; /* Rojo/Naranja (CTA/Acento) */
+    --text-color: #333;
+    --bg-light: #f8f9fa;
+    --white: #ffffff;
+    --gray: #6c757d;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: var(--text-color);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+h2 {
+    font-size: 2rem;
+    color: var(--primary-color);
+    margin-bottom: 2rem;
+    text-align: center; /* Centrar todos los H2 por defecto */
+}
+
+
+
+header {
+    background-color: var(--white);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 50px;
+    height: 50px;
+}
+
+.logo h1 {
+    color: var(--primary-color);
+    font-size: 1.5rem;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--text-color);
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover,
+nav a.active {
+    background-color: var(--secondary-color);
+    color: var(--white);
+}
+
+.hamburger {
+    display: none; /* Oculto por defecto en desktop */
+    flex-direction: column;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+}
+
+.hamburger span {
+    width: 25px;
+    height: 3px;
+    background-color: var(--primary-color);
+    margin: 3px 0;
+    transition: 0.3s;
+}
+
+
+
+
+
+
+.hero-section {
+    /* Colores aplicados directamente para mantener consistencia con la petición anterior */
+    background: linear-gradient(to right, #0A2463, #0D3B66);
+    padding: 100px 0;
+    min-height: calc(100vh - 80px); 
+    display: flex;
+    align-items: center;
+}
+
+.hero-section .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero-content {
+    flex: 1;
+    max-width: 600px;
+}
+
+.hero-content .subtitle {
+    display: inline-block;
+    background-color: rgba(255, 255, 255, 0.1);
+    color: #FFFFFF; 
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    color: #FFFFFF;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 40px;
+    color: #E0E0E0;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    padding: 15px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background-color: #4A90E2; 
+    color: #FFFFFF; 
+    border: none;
+}
+
+.btn-primary i {
+    margin-left: 10px;
+}
+
+.btn-primary:hover {
+    background-color: #3A7BCF; 
+}
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    padding: 50px;
+    min-height: 400px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+}
+
+.hero-image .large-icon {
+    font-size: 180px;
+    color: rgba(255, 255, 255, 0.3);
+}
+
+
+
+
+.beneficios {
+    padding: 4rem 0;
+    background-color: var(--white);
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.beneficios-grid {
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.beneficio-tarjeta {
+    flex: 1 1 300px;
+    max-width: 350px;
+    padding: 2rem;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    border: 1px solid var(--bg-light);
+    box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
+
+.beneficio-tarjeta:hover {
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    transform: translateY(-5px);
+    border-color: var(--secondary-color);
+}
+
+.beneficio-tarjeta i {
+    font-size: 3rem;
+    color: var(--secondary-color);
+    margin-bottom: 1rem;
+}
+
+.beneficio-tarjeta h3 {
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+}
+
+
+
+
+.destacados {
+    padding: 4rem 0;
+    background-color: var(--bg-light);
+}
+
+.destacados h2 {
+    margin-bottom: 3rem;
+}
+
+.noticias-grid {
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.tarjeta {
+    background: var(--white);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, border-color 0.3s ease;
+    flex: 1 1 45%;
+    max-width: 450px;
+    border: 1px solid transparent;
+}
+
+.tarjeta:hover {
+    transform: translateY(-5px);
+    border-color: var(--secondary-color);
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.tarjeta-content {
+    padding: 1.5rem;
+}
+
+.tarjeta h3 {
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+}
+
+.fecha {
+    color: var(--gray);
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+}
+
+.enlace-naranja {
+    color: var(--secondary-color);
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.enlace-naranja:hover {
+    color: var(--primary-color);
+}
+
+.ver-todo {
+    text-align: center;
+    margin-top: 3rem;
+}
+
+
+
+.eventos-destacados {
+    padding: 4rem 0;
+    text-align: center;
+}
+
+.eventos-grid {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.evento {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background: var(--white);
+    padding: 1.5rem;
+    border-radius: 10px;
+    border-left: 5px solid var(--secondary-color);
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    flex: 1 1 300px;
+    max-width: 400px;
+    text-align: left;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.evento:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+.fecha-evento {
+    background: var(--secondary-color);
+    color: var(--white);
+    padding: 0.7rem;
+    border-radius: 5px;
+    text-align: center;
+    min-width: 70px;
+}
+
+.dia {
+    display: block;
+    font-size: 1.7rem;
+    font-weight: bold;
+    line-height: 1;
+}
+
+.mes {
+    font-size: 0.9rem;
+}
+
+.info-evento h3 {
+    color: var(--primary-color);
+    margin: 0;
+    font-size: 1.2rem;
+}
+
+.info-evento p {
+    margin: 0;
+    color: var(--gray);
+    font-size: 0.9rem;
+}
+
+
+
+footer {
+    background: var(--primary-color);
+    color: var(--white);
+    padding: 3rem 0 1rem;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+    gap: 40px; /* Aumentar el gap para móvil */
+}
+
+.footer-section {
+    flex: 1 1 200px;
+}
+
+.footer-section h3 {
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    padding-bottom: 0.5rem;
+}
+
+.footer-section p,
+.footer-section ul li {
+    margin-bottom: 0.5rem;
+}
+
+.footer-section p i {
+    margin-right: 10px;
+}
+
+.footer-section ul {
+    list-style: none;
+}
+
+.footer-section ul li a {
+    color: var(--white);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-section ul li a:hover {
+    color: var(--secondary-color);
+}
+
+.social-links a {
+    color: var(--white);
+    font-size: 1.5rem;
+    margin-right: 1rem;
+    transition: color 0.3s;
+}
+
+.social-links a:hover {
+    color: var(--secondary-color);
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 0.9rem;
+}
+
+
+
+
+
+@media (max-width: 900px) {
+    /* Ajustes generales */
+    .container {
+        padding: 0 15px;
+    }
+    
+    h2 {
+        font-size: 1.75rem;
+    }
+
+    /* 1. HEADER (Muestra hamburguesa, oculta navegación) */
+    .hamburger {
+        display: flex;
+    }
+
+    nav {
+        /* Oculta la navegación en desktop */
+        display: none; 
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: var(--white);
+        box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+        z-index: 999;
+        /* Estilo para cuando se activa con JS */
+    }
+
+    nav.active {
+        display: block;
+    }
+
+    nav ul {
+        flex-direction: column;
+        padding: 1rem 0;
+    }
+    
+    nav ul li {
+        text-align: center;
+    }
+    
+    nav a {
+        display: block;
+        padding: 1rem 0;
+        margin: 0.2rem 1rem;
+        border-bottom: 1px solid var(--bg-light);
+    }
+    
+    /* 2. HERO SECTION (Apilar contenido) */
+    .hero-section {
+        padding: 80px 0;
+        min-height: 400px; /* Reducir altura en móvil */
+    }
+
+    .hero-section .container {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .hero-content {
+        max-width: 100%;
+        order: 2; /* Texto abajo */
+    }
+    
+    .hero-content h1 {
+        font-size: 2.5rem; /* Reducir tamaño de título */
+        line-height: 1.1;
+    }
+    
+    .hero-content p {
+        font-size: 1rem;
+    }
+    
+    .hero-buttons {
+        justify-content: center;
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .hero-image {
+        padding: 30px;
+        order: 1; /* Imagen/Icono arriba */
+        min-height: 250px;
+        margin-bottom: 2rem;
+    }
+    
+    .hero-image .large-icon {
+        font-size: 100px; /* Reducir tamaño del ícono */
+    }
+
+    /* 3. SECCIONES DE CUADRÍCULA (Apilar en una sola columna) */
+    .beneficios-grid,
+    .noticias-grid,
+    .eventos-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .beneficio-tarjeta,
+    .tarjeta,
+    .evento {
+        max-width: 100%;
+        flex-basis: 100%;
+        width: 100%;
+    }
+    
+    .tarjeta img {
+        height: 180px;
+    }
+
+    /* 6. FOOTER (Alinear secciones a la izquierda) */
+    .footer-content {
+        flex-direction: column;
+        gap: 30px;
+    }
+    
+    .footer-section {
+        flex-basis: 100%;
+        text-align: left;
+    }
+    
+    .social-links {
+        text-align: left;
+    }
+}
+
+/* Ajuste fino para móviles muy pequeños */
+@media (max-width: 480px) {
+    .logo h1 {
+        font-size: 1.3rem;
+    }
+    
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+    
+    .btn {
+        padding: 12px 20px;
+        font-size: 15px;
+    }
+}

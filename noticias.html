@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noticias - Escuela Moderna</title>
+    <link rel="stylesheet" href="css/noticias.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="img/icono.png" alt="Logo Escuela Moderna">
+                    <h1>Escuela Moderna</h1>
+                </div>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <nav id="nav">
+                    <ul>
+                        <li><a href="index.html" class="active">Inicio</a></li>
+                        <li><a href="noticias.html">Noticias</a></li>
+                        <li><a href="calendario.html">Calendario</a></li>
+                        <li><a href="galeria.html">Galería</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                        <li><a href="sobre-nosotros.html">Sobre Nosotros</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+
+    <main>
+        <section class="noticias-principal">
+            <div class="container">
+                <h1>Noticias</h1>
+                <div class="noticias-container">
+                    <div class="noticias-grid" id="noticias-grid">
+                        
+                        <article class="tarjeta-noticia" data-categoria-slug="deportes" data-fecha-archivo="marzo 2024">
+                            <img src="img/campeonato.jpg" alt="Noticia 1">
+                            <div class="tarjeta-content">
+                                <span class="categoria">Deportes</span>
+                                <h3>Campeonato de Fútbol Interescolar</h3>
+                                <p class="fecha">20 de Marzo, 2024</p>
+                                <p>Nuestro equipo de fútbol quedó en primer lugar del campeonato regional. Los estudiantes mostraron gran talento y espíritu deportivo...</p>
+                                <a href="noticia-1.html" class="leer-mas">Leer completo</a>
+                            </div>
+                        </article>
+                        
+                        <article class="tarjeta-noticia" data-categoria-slug="academico" data-fecha-archivo="marzo 2024">
+                            <img src="img/exposicion.jpg" alt="Noticia 2">
+                            <div class="tarjeta-content">
+                                <span class="categoria">Académico</span>
+                                <h3>Exposición de Ciencias Naturales</h3>
+                                <p class="fecha">18 de Marzo, 2024</p>
+                                <p>Los alumnos de tercer año presentaron sus proyectos de investigación en la feria científica anual. Los temas incluyen energía renovable...</p>
+                                <a href="noticia-2.html" class="leer-mas">Leer completo</a>
+                            </div>
+                        </article>
+                        
+                        <article class="tarjeta-noticia" data-categoria-slug="cultural" data-fecha-archivo="marzo 2024">
+                            <img src="img/festival.jpg" alt="Noticia 3">
+                            <div class="tarjeta-content">
+                                <span class="categoria">Cultural</span>
+                                <h3>Festival de Arte y Música</h3>
+                                <p class="fecha">15 de Marzo, 2024</p>
+                                <p>La escuela celebró su festival anual de arte con presentaciones de música, danza y exposiciones de arte estudiantil...</p>
+                                <a href="noticia-3.html" class="leer-mas">Leer completo</a>
+                            </div>
+                        </article>
+                        
+                        <article class="tarjeta-noticia" data-categoria-slug="eventos" data-fecha-archivo="marzo 2024">
+                            <img src="img/Lectura.jfif" alt="Noticia 4">
+                            <div class="tarjeta-content">
+                                <span class="categoria">Eventos</span>
+                                <h3>Semana de la Lectura</h3>
+                                <p class="fecha">10 de Marzo, 2024</p>
+                                <p>Durante toda la semana se realizaron actividades literarias, incluyendo la visita de autores locales y maratones de lectura...</p>
+                                <a href="noticia-4.html" class="leer-mas">Leer completo</a>
+                            </div>
+                        </article>
+                        
+                        <article class="tarjeta-noticia" data-categoria-slug="deportes" data-fecha-archivo="marzo 2024">
+                            <img src="img/natacion.jpg" alt="Noticia 5">
+                            <div class="tarjeta-content">
+                                <span class="categoria">Deportes</span>
+                                <h3>Natación Gana Medallas de Oro</h3>
+                                <p class="fecha">8 de Marzo, 2024</p>
+                                <p>Nuestros nadadores obtuvieron 5 medallas de oro en los Juegos Estudiantiles. Felicitaciones a todo el equipo...</p>
+                                <a href="noticia-5.html" class="leer-mas">Leer completo</a>
+                            </div>
+                        </article>
+                        
+                        <article class="tarjeta-noticia" data-categoria-slug="academico" data-fecha-archivo="marzo 2024">
+                            <img src="img/laboratorio.jpg" alt="Noticia 6">
+                            <div class="tarjeta-content">
+                                <span class="categoria">Académico</span>
+                                <h3>Nueva Laboratorio de Computo</h3>
+                                <p class="fecha">5 de Marzo, 2024</p>
+                                <p>Inauguramos nuestro nuevo laboratorio de cómputo con 30 computadoras de última generación para los estudiantes...</p>
+                                <a href="noticia-6.html" class="leer-mas">Leer completo</a>
+                            </div>
+                        </article>
+                    </div>
+                    <aside class="sidebar">
+                        <div class="filtros">
+                            <h3>Filtrar por Categoría</h3>
+                            <ul id="lista-categorias">
+                                <li><a href="#" class="filtro-btn active" data-categoria="todos">Todas</a></li>
+                                <li><a href="#" class="filtro-btn" data-categoria="deportes">Deportes</a></li>
+                                <li><a href="#" class="filtro-btn" data-categoria="academico">Académico</a></li>
+                                <li><a href="#" class="filtro-btn" data-categoria="cultural">Cultural</a></li>
+                                <li><a href="#" class="filtro-btn" data-categoria="eventos">Eventos</a></li>
+                            </ul>
+                        </div>
+                        <div class="archivo">
+                            <h3>Archivo</h3>
+                            <ul id="lista-archivo">
+                                <li><a href="#" class="archivo-btn active" data-archivo="todos">Todos los meses</a></li>
+                                <li><a href="#" class="archivo-btn" data-archivo="marzo 2024">Marzo 2024</a></li>
+                                <li><a href="#" class="archivo-btn" data-archivo="febrero 2024">Febrero 2024</a></li>
+                                <li><a href="#" class="archivo-btn" data-archivo="enero 2024">Enero 2024</a></li>
+                                <li><a href="#" class="archivo-btn" data-archivo="diciembre 2023">Diciembre 2023</a></li>
+                            </ul>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <div id="news-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div id="modal-body">
+                <h2>[Título de la Noticia]</h2>
+                <p class="modal-fecha">[Fecha]</p>
+                <div class="modal-text-content">
+                    <p>Este es el texto completo de la noticia simulada. Para una implementación real, cargarías este contenido desde un archivo o API.</p>
+                    <p>Nuestro equipo de fútbol quedó en primer lugar del campeonato regional. Los estudiantes mostraron gran talento y espíritu deportivo. Este es un párrafo adicional para simular más texto y justificar el uso del modal para leer el artículo completo.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Calle Principal 123, Ciudad</p>
+                    <p><i class="fas fa-phone"></i> (555) 123-4567</p>
+                    <p><i class="fas fa-envelope"></i> info@escuelamoderna.edu</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Enlaces Rápidos</h3>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="noticias.html">Noticias</a></li>
+                        <li><a href="calendario.html">Calendario</a></li>
+                        <li><a href="galeria.html">Galería</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Redes Sociales</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Escuela Moderna. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/noticias.js"></script> </body>
+</html>
